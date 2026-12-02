@@ -2,7 +2,7 @@ import { eslintConfig } from '@kitschpatrol/eslint-config'
 
 export default eslintConfig(
 	{
-		ignores: ['test/assets/', '**/changelog.md'],
+		ignores: ['test/assets/'],
 		ts: {
 			overrides: {
 				'ts/no-deprecated': 'off',
