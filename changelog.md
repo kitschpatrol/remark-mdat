@@ -9,6 +9,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [3.1.5] - 2026-12-01
+
+### Documentation
+
+- Update the readme’s contributing section to describe `ksc`, `mdat`, and `chagent`, link the changelog, and remove the specific mention of AI-generated pull requests.
+
+### Maintenance
+
+- Raise the runtime dependency minimums for `lognow` to 0.8.9 and `type-fest` to 6.0.3.
+- Update `@kitschpatrol/shared-config` to 8.15.0 and Vitest and its V8 coverage provider to 5.1.2. Remove redundant CSpell, ESLint, and Knip overrides.
+- Update pnpm to 12.25.1 and remove the unused `unrs-resolver` build approval and expired `chagent` release-age exemption.
+- Update the GitHub Action that opens dependency-update pull requests to v1.3.1.
+- Add `.claude/skills` as a destination for pnpm-linked agent skills.
+
 ## [3.1.4] - 2026-11-19
 
 ### Documentation
@@ -836,3 +850,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [3.1.2]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.1...v3.1.2
 [3.1.3]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.2...v3.1.3
 [3.1.4]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.3...v3.1.4
+[3.1.5]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.4...v3.1.5
