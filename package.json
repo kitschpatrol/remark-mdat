@@ -59,31 +59,31 @@
 		"gray-matter-es": "^0.2.1",
 		"hast-util-from-html": "^2.1.0",
 		"json5": "^2.2.3",
-		"lognow": "^0.8.9",
+		"lognow": "^0.9.1",
 		"picocolors": "^1.1.1",
 		"remark": "^15.0.1",
 		"remark-gfm": "^4.0.1",
 		"type-fest": "^6.0.3",
-		"unified": "^11.0.5",
+		"unified": "^11.0.6",
 		"unist-util-visit": "^5.2.0",
-		"vfile": "^6.0.3",
+		"vfile": "^6.0.4",
 		"vfile-message": "^4.0.4",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "^0.18.5",
-		"@kitschpatrol/chagent": "^0.8.0",
-		"@kitschpatrol/shared-config": "^8.15.0",
+		"@kitschpatrol/chagent": "^0.11.0",
+		"@kitschpatrol/shared-config": "^8.16.0",
 		"@types/node": "~24.13.6",
 		"@vitest/coverage-v8": "^5.1.2",
 		"bumpp": "^12.3.0",
 		"publint": "^0.3.25",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.13",
 		"typescript": "~6.0.3",
 		"vitest": "^5.1.2"
 	},
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.31.0",
 	"engines": {
 		"node": "^24.16.0 || >=26.3.0"
 	}

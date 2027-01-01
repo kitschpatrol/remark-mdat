@@ -67,28 +67,26 @@ export type Rule =
 	 */
 	| {
 			/**
-			 * Gets content to expand into the comment. Can be a simple string for
-			 * direct replacement, a function that returns a string, or an async
-			 * function that returns a string.
+			 * Gets content to expand into the comment. Can be a simple string for direct
+			 * replacement, a function that returns a string, or an async function that
+			 * returns a string.
 			 *
 			 * If a function is provided, it will be passed the following arguments:
 			 *
-			 * @param options JSON value of options parsed immediately after the
-			 *   comment keyword in the comment, e.g.: `<!-- keyword({something:
-			 *   true}) -->` or `<!-- keyword {something: true}-->` Sets options to
-			 *   {something: true}
-			 * @param context Rule context containing the mdast AST, parsed
-			 *   frontmatter, and file path.
+			 * @param options JSON value of options parsed immediately after the comment
+			 *   keyword in the comment, e.g.: `<!-- keyword({something: true}) -->` or
+			 *   `<!-- keyword {something: true}-->` Sets options to {something: true}
+			 * @param context Rule context containing the mdast AST, parsed frontmatter,
+			 *   and file path.
 			 *
-			 * @returns A string with the generated content. The string will be parsed
-			 *   as Markdown and inserted into the document at the comment's
-			 *   location.
+			 * @returns A string with the generated content. The string will be parsed as
+			 *   Markdown and inserted into the document at the comment's location.
 			 */
 			content:
 				((options: JsonValue, context: RuleContext) => Promise<string> | string) | Rule[] | string
 			/**
-			 * The order in which the rule should be applied during processing.
-			 * Defaults to 0.
+			 * The order in which the rule should be applied during processing. Defaults
+			 * to 0.
 			 */
 			order?: number
 	  }
