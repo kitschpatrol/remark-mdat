@@ -22,7 +22,7 @@ export async function mdatExpand(tree: Root, file: VFile, rules: NormalizedRules
 
 	// Build context for rule content functions
 
-	const frontmatter: Record<string, unknown> | undefined = (() => {
+	const frontmatter = (() => {
 		if (typeof file.value !== 'string') {
 			return
 		}

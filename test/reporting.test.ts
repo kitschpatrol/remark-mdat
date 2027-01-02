@@ -1,7 +1,7 @@
 import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'
 import { describe, expect, it } from 'vitest'
-import type { MdatFileReport, Rules } from '../src'
+import type { Rules } from '../src'
 import remarkMdat, {
 	getMdatReports,
 	mdatClean,
@@ -25,7 +25,7 @@ describe('getMdatReports', () => {
 		const result = await expandToVfile(markdown, rules)
 		const reports = getMdatReports([result])
 		expect(reports).toHaveLength(1)
-		const report: MdatFileReport = reports[0]!
+		const report = reports[0]!
 		// Should have warnings (mystery missing rule) and infos (keyword expanded)
 		expect(report.warnings.length + report.infos.length).toBeGreaterThan(0)
 	})
