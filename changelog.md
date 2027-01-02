@@ -9,6 +9,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [3.1.6] - 2027-01-01
+
+### Changed
+
+- Widen the TypeScript types for `setLogger` to accept stream-like targets regardless of what their `write()` method returns.
+
+### Fixed
+
+- Update `lognow` to 0.9.1 to prevent line wrapping and ANSI-colored log prefixes in piped and non-terminal CI output.
+
+### Documentation
+
+- Add a monthly npm download count badge to the readme.
+
+### Maintenance
+
+- Raise the runtime dependency minimums for `unified` to 11.0.6 and `vfile` to 6.0.4.
+- Update `@kitschpatrol/shared-config` to 8.16.0, `@kitschpatrol/chagent` to 0.11.0, and `tsdown` to 0.23.13. Remove redundant type annotations in the expansion utility and reporting tests.
+- Update pnpm to 12.31.0 and migrate the ESLint 10 exception for `eslint-plugin-jsx-a11y` from the deprecated `peerDependencyRules` setting to a scoped `:peer` override.
+- Override deprecated `glob` 10 with `glob` 15 for `@npmcli/map-workspaces`, `@npmcli/package-json`, and `unified-engine`.
+- Update the GitHub Actions for Node.js setup, release notes, releases, repository metadata synchronization, and dependency-update pull requests.
+- Update the MIT license copyright year to 2027.
+
 ## [3.1.5] - 2026-12-01
 
 ### Documentation
@@ -851,3 +874,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [3.1.3]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.2...v3.1.3
 [3.1.4]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.3...v3.1.4
 [3.1.5]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.4...v3.1.5
+[3.1.6]: https://github.com/kitschpatrol/remark-mdat/compare/v3.1.5...v3.1.6
